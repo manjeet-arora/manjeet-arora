@@ -1,7 +1,7 @@
 
 # Hi, I'm Manjeet Arora 👋
 
-### Passionate Data Analyst| Business Analytics Enthusiast
+### Passionate Data Analyst | Business Analytics Enthusiast
 
 Welcome to my GitHub profile!
 
