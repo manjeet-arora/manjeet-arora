@@ -23,8 +23,6 @@ I enjoy working on practical projects, developing dashboards, analysing datasets
 
 ## 🛠️ Technical Skills
 
-## 🛠️ Technical Skills
-
 **Data Analysis & Visualization**
 - Microsoft Excel (Pivot Tables, VLOOKUP, XLOOKUP, Dashboards)
 - Power BI (Data Visualization, Interactive Dashboards)
@@ -89,3 +87,4 @@ To build a strong career in Data Analytics by combining analytical thinking, tec
 ---
 
 ⭐ Thank you for visiting my profile!
+Manjeet Arora
