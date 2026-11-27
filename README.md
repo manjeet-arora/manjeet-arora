@@ -1,70 +1,60 @@
-# manjeet-arora-
-Manjeet Arora | Data Analyst | Projects &amp; Portfolio
 
 # Hi, I'm Manjeet Arora 👋
 
-### Aspiring Data Analyst | Business Intelligence Enthusiast
+### Aspiring Data Analyst | Business Analytics Enthusiast
 
-I am building my career in Data Analytics, with an interest in transforming raw data into meaningful insights and supporting data-driven business decisions.
+Welcome to my GitHub profile!
 
-I enjoy working on practical projects, exploring datasets, developing dashboards, and continuously improving my analytical skills.
+I am building my career in Data Analytics, with an interest in transforming data into meaningful insights and supporting data-driven business decisions.
+
+I enjoy working on practical projects, developing dashboards, analysing datasets, and continuously improving my analytical skills.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 📊 Focused on Data Analytics and Business Intelligence.
-- 💼 Interested in Data Analyst and Business Analyst opportunities.
-- 📈 Building hands-on projects using real-world business scenarios.
-- 🌱 Continuously learning new tools and analytical techniques.
-- 🎯 Goal: Become a skilled Data Analyst and grow in the analytics field.
+- 📊 Focused on Data Analytics and Business Analytics.
+- 💡 Interested in solving business problems using data.
+- 📈 Building practical projects and analytical dashboards.
+- 🌱 Continuously learning and improving my technical skills.
+- 🎯 Aspiring to grow as a Data Analyst.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Data Analysis:** Microsoft Excel, SQL
-
-**Data Visualization:** Power BI, Excel Dashboards
-
-**Programming:** Python
-
-**Data Transformation:** Power Query
-
-**Automation:** Excel VBA
+**Microsoft Office Suite:**
+- Excel (Pivot Tables, VLOOKUP, Dashboards)
+- Word (Mail Merge, Report Formatting)
+- PowerPoint (Business Presentations)
+- Outlook (Email Management)
 
 ---
 
-## 📂 My Projects
+## 📂 My Portfolio
 
 | Portfolio | Description |
 |---|---|
-| Excel Analytics | Dashboards, trackers and automation |
-| SQL Analytics | Data querying and business analysis |
-| Power BI | Interactive dashboards and reporting |
-| Python Analytics | Data analysis and exploration |
+| Excel Data Analytics | Excel dashboards, trackers and automation projects |
 
-🔗 [Explore My GitHub Repositories](https://github.com/manjeet-arora?tab=repositories)
+📌 [Explore My Excel Portfolio](https://github.com/manjeet-arora/excel-data-analytics-portfolio)
 
----
-
-## 📚 Currently Learning
-
-- Advanced SQL
-- Power BI and DAX
-- Python for Data Analysis
-- Business Intelligence
-- Data Storytelling
+📌 [Explore All Repositories](https://github.com/manjeet-arora?tab=repositories)
 
 ---
 
-## 🏆 Career Goals
+## 📚 Learning & Development
 
-- Build strong analytical foundations.
-- Develop industry-relevant projects.
-- Improve business problem-solving skills.
-- Earn relevant professional certifications.
-- Grow as a Data Analytics professional.
+- Strengthening Data Analytics fundamentals.
+- Practising business-oriented data analysis.
+- Building hands-on portfolio projects.
+- Continuously improving problem-solving abilities.
+
+---
+
+## 🎯 Career Objective
+
+To build a strong career in Data Analytics by combining analytical thinking, technical skills, and business understanding to deliver meaningful insights.
 
 ---
 
