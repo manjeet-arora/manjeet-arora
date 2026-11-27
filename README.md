@@ -1,7 +1,7 @@
 
 # Hi, I'm Manjeet Arora 👋
 
-### Aspiring Data Analyst | Business Analytics Enthusiast
+### Passionate | Business Analytics Enthusiast
 
 Welcome to my GitHub profile!
 
@@ -23,11 +23,33 @@ I enjoy working on practical projects, developing dashboards, analysing datasets
 
 ## 🛠️ Technical Skills
 
-**Microsoft Office Suite:**
-- Excel (Pivot Tables, VLOOKUP, Dashboards)
-- Word (Mail Merge, Report Formatting)
-- PowerPoint (Business Presentations)
-- Outlook (Email Management)
+## 🛠️ Technical Skills
+
+**Data Analysis & Visualization**
+- Microsoft Excel (Pivot Tables, VLOOKUP, XLOOKUP, Dashboards)
+- Power BI (Data Visualization, Interactive Dashboards)
+- SQL (Data Querying, Joins, Subqueries, Aggregations)
+
+**Programming**
+- Python (Pandas, NumPy)
+
+**Data Analytics**
+- Data Cleaning
+- Data Transformation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Intelligence
+- Statistical Analysis
+
+**Business & Reporting**
+- Business Analysis
+- KPI Analysis
+- Dashboard Reporting
+- Data-Driven Decision Making
+
+**Other Tools**
+- Microsoft PowerPoint
+- Microsoft Word
 
 ---
 
