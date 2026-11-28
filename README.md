@@ -52,11 +52,15 @@ I enjoy working on practical projects, developing dashboards, analysing datasets
 
 ---
 
-## 📂 My Portfolio
+# 📁 My Portfolio
 
 | Portfolio | Description |
 |---|---|
 | Excel Practice Projects | Excel dashboards, trackers and automation projects |
+| Power BI Practice Projects | Interactive dashboards, data visualization and business reporting |
+| SQL Practice Projects | SQL queries, data analysis and database practice |
+| Python Practice Projects | Python programming, data cleaning and exploratory data analysis |
+| Business Case Studies | Real-world business problems, analytical thinking and data-driven recommendations |
 
 📌 [Explore All Repositories](https://github.com/manjeet-arora?tab=repositories)
 
