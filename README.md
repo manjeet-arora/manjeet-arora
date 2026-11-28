@@ -55,9 +55,9 @@ I enjoy working on practical projects, developing dashboards, analysing datasets
 
 | Portfolio | Description |
 |---|---|
-| Excel Data Analytics | Excel dashboards, trackers and automation projects |
+| Excel Practice Projects | Excel dashboards, trackers and automation projects |
 
-📌 [Explore My Excel Portfolio](https://github.com/manjeet-arora/excel-data-analytics-portfolio)
+📌 
 
 📌 [Explore All Repositories](https://github.com/manjeet-arora?tab=repositories)
 
