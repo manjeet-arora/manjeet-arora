@@ -1,94 +1,50 @@
+# 🌸 Hey there, I'm Manjeet Arora!
 
-# Hi, I'm Manjeet Arora 👋
+Welcome to my little corner of GitHub! 👋
 
-### Passionate Data Analyst 
+I'm an aspiring **Data Analyst** passionate about turning raw data into meaningful insights and solving real-world business problems through data.
 
-Welcome to my GitHub profile!
+I'm continuously learning, exploring new tools, and building practical projects to strengthen my analytical and problem-solving skills.
 
-I am building my career in Data Analytics, with an interest in transforming data into meaningful insights and supporting data-driven business decisions.
+Here's what you'll find in my GitHub journey:
 
-I enjoy working on practical projects, developing dashboards, analysing datasets, and continuously improving my analytical skills.
+- 📊 **Excel Projects** – Dashboards, data analysis, automation, and business reporting.
+- 🗃️ **SQL Projects** – Query practice, data manipulation, and business problem-solving.
+- 📈 **Power BI Projects** – Interactive dashboards, data visualization, and reporting.
+- 🐍 **Python Projects** – Data cleaning, analysis, and exploratory data analysis.
+- 💡 **Business Case Studies** – Practical business scenarios, analytical thinking, and data-driven recommendations.
 
----
+Whether you're here to explore my projects, learn something new, or connect over data analytics, I'm glad you're here!
 
-## 👩‍💻 About Me
-
-- 📊 Focused on Data Analytics and Business Analytics.
-- 💡 Interested in solving business problems using data.
-- 📈 Building practical projects and analytical dashboards.
-- 🌱 Continuously learning and improving my technical skills.
-- 🎯 Aspiring to grow as a Data Analyst.
-
----
-
-## 🛠️ Technical Skills
-
-**Data Analysis & Visualization**
-- Microsoft Excel (Pivot Tables, VLOOKUP, XLOOKUP, Dashboards)
-- Power BI (Data Visualization, Interactive Dashboards)
-- SQL (Data Querying, Joins, Subqueries, Aggregations)
-
-**Programming**
-- Python (Pandas, NumPy)
-
-**Data Analytics**
-- Data Cleaning
-- Data Transformation
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Business Intelligence
-- Statistical Analysis
-
-**Business & Reporting**
-- Business Analysis
-- KPI Analysis
-- Dashboard Reporting
-- Data-Driven Decision Making
-
-**Other Tools**
-- Microsoft PowerPoint
-- Microsoft Word
-- Basics of Computer
+**Let's connect, learn, and grow together — one dataset at a time!** 🚀
 
 ---
 
-# 📁 My Portfolio
+## 🌐 Let's Connect!
 
-| Portfolio | Description |
-|---|---|
-| Excel Practice Projects | Excel dashboards, trackers and automation projects |
-| Power BI Practice Projects | Interactive dashboards, data visualization and business reporting |
-| SQL Practice Projects | SQL queries, data analysis and database practice |
-| Python Practice Projects | Python programming, data cleaning and exploratory data analysis |
-| Business Case Studies | Real-world business problems, analytical thinking and data-driven recommendations |
-
-📌 [Explore All Repositories](https://github.com/manjeet-arora?tab=repositories)
-
----
-
-## 📚 Learning & Development
-
-- Strengthening Data Analytics fundamentals.
-- Practising business-oriented data analysis.
-- Building hands-on portfolio projects.
-- Continuously improving problem-solving abilities.
-
----
-
-## 🎯 Career Objective
-
-To build a strong career in Data Analytics by combining analytical thinking, technical skills, and business understanding to deliver meaningful insights.
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manjeet-arora-analyst/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manjeet%20Arora-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manjeet-arora-analyst/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/manjeet-arora)
-  
+
 ---
 
-⭐ Thank you for visiting my profile!
+## 💻 Tech Stack & Tools
 
-Manjeet Arora
+**Data Analysis & Visualization**
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Python Libraries**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+---
+
+🌱 *Currently learning, building projects, exploring business case studies, and growing as a Data Analyst.*
+
+⭐ Thanks for visiting my profile!
