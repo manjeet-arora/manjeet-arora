@@ -48,6 +48,7 @@ I enjoy working on practical projects, developing dashboards, analysing datasets
 **Other Tools**
 - Microsoft PowerPoint
 - Microsoft Word
+- Basics of Computer
 
 ---
 
