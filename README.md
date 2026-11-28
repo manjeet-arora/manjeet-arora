@@ -57,8 +57,6 @@ I enjoy working on practical projects, developing dashboards, analysing datasets
 |---|---|
 | Excel Practice Projects | Excel dashboards, trackers and automation projects |
 
-📌 
-
 📌 [Explore All Repositories](https://github.com/manjeet-arora?tab=repositories)
 
 ---
@@ -83,9 +81,9 @@ To build a strong career in Data Analytics by combining analytical thinking, tec
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manjeet-arora-analyst/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/manjeet-arora)
-
+  
 ---
 
 ⭐ Thank you for visiting my profile!
 
-Manjeet Arora
+      Manjeet Arora
