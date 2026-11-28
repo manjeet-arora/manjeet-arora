@@ -9,18 +9,23 @@ I'm continuously learning, exploring analytical tools, and building practical pr
 Here's what you'll find in my GitHub journey:
 
 * 📊 **Practice Projects & Dashboards:** Mini-projects, Excel dashboards, and Power BI reports I’m building as I learn
-* 📚 **Things I’ve Learned:** Study notes, queries, and takeaways from exploring data analysis and debugging code
+* 📚 **Things I'm adding here :** Study notes, queries, and takeaways from exploring data analysis and debugging code
 * 🌱 **Bits of Inspiration:** My journey of upskilling, staying consistent, and growing step by step
 Whether you're here to explore my projects, discover something useful, or connect over data analytics, I'm glad you're here!
 
 Let's connect, learn, and grow together!
 
 
-## 🌐 Let's Connect:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manjeet_Arora-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manjeet-arora-analyst/)
+
+## 🌐 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/manjeet-arora-analyst/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/manjeet-arora)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:manjeetarora0425@gmail.com)
+
 
 
 ---
